@@ -1,0 +1,1163 @@
+[INFO] 2025-11-15 14:41:09 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 14:41:09 [analytics.views] [UPLOAD] File: walmart_retail_declining_sales.csv, Size: 405011 bytes (395.52 KB)
+[INFO] 2025-11-15 14:41:09 [analytics.views] [UPLOAD] Saved file with ID: 11
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/walmart_retail_declining_sales_BPgXLuE.csv
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6840, Columns: 10
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Store', 'Date', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Store': dtype('int64'), 'Date': dtype('O'), 'Weekly_Sales': dtype('float64'), 'Holiday_Flag': dtype('int64'), 'Temperature': dtype('float64'), 'Fuel_Price': dtype('float64'), 'CPI': dtype('float64'), 'Unemployment': dtype('float64'), 'Stockout_Events': dtype('int64'), 'Overstock_Items': dtype('int64')}
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2020-01-12 00:00:00 to 2022-12-04 00:00:00
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 9, Categorical cols: 0
+[INFO] 2025-11-15 14:41:09 [analytics.views] [UPLOAD] Metadata updated - Columns: 10, Rows: 6840
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 11 - Shape: (6840, 10), Memory: 534.50 KB
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 11 - Shape: (6840, 10), Memory: 534.50 KB
+[INFO] 2025-11-15 14:41:09 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 11
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 9 numeric columns
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Store: Mean=23.00, Median=23.00, Std=12.99
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Weekly_Sales: Mean=1740687.22, Median=1725850.49, Std=498108.40
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Holiday_Flag: Mean=0.10, Median=0.00, Std=0.29
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Temperature: Mean=61.50, Median=61.05, Std=15.57
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=2.87, Median=2.87, Std=0.19
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] CPI: Mean=214.23, Median=214.23, Std=1.96
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Unemployment: Mean=9.49, Median=9.49, Std=0.87
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Stockout_Events: Mean=12.43, Median=12.00, Std=6.50
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [STATISTICS] Overstock_Items: Mean=42.86, Median=43.00, Std=16.30
+[INFO] 2025-11-15 14:41:09 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 9, Categorical cols: 0
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 11
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6840, 10), Columns: ['Store', 'Date', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Column analysis - Numeric: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items'], Date: ['Date']
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] === VISUALIZATION 1: Weekly Sales Trend (Line Chart) ===
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_LINE] Generating line chart: 'Weekly Sales Trend Over Time'
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_LINE] X-axis: Date, Y-axis: Weekly_Sales, Data points: 6840
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_LINE] Date range: 2020-01-12 00:00:00 to 2022-12-04 00:00:00
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_LINE] Trend: DECREASING by 64.36%
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_LINE] Weekly_Sales - Mean: 1740687.22, Min: 751623.09, Max: 3328908.08, Range: 2577284.99
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_LINE] Chart saved: viz1_sales_trend_11.png
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Visualization 1 completed
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] === VISUALIZATION 2: Sales by Store (Bar Chart) ===
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Total Sales by Store'
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] X-axis: Store, Y-axis: Weekly_Sales, Aggregation: sum
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Categories: 45, Showing: 20
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {2: 306968423.98, 1: 306359207.06, 3: 303760182.11}
+[WARNING] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Limited to top 20 categories out of 20
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Highest: 2 = 306968423.98, Lowest: 21 = 270145164.52
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Total sum: 5768212091.39, Average: 288410604.57
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz2_sales_by_store_11.png
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Visualization 2 completed
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] === VISUALIZATION 3: Temperature vs Sales (Scatter Plot) ===
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_SCATTER] Generating scatter plot: 'Impact of Temperature on Weekly Sales'
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_SCATTER] X-axis: Temperature, Y-axis: Weekly_Sales, Trendline: True
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_SCATTER] Data points: 6840 (removed 0 NaN values)
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_SCATTER] Trendline equation: y = 131.16x + 1732621.16
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_SCATTER] Correlation: 0.0041 (weak positive)
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_SCATTER] Chart saved: viz3_temp_vs_sales_11.png
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Visualization 3 completed
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] === VISUALIZATION 4: Holiday Comparison (Bar Chart) ===
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Sales Comparison: Holiday vs Non-Holiday'
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] X-axis: Holiday_Flag, Y-axis: Weekly_Sales, Aggregation: mean
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Categories: 2, Showing: 2
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {1: 1975279.6382461537, 0: 1716053.115828756}
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Highest: 1 = 1975279.64, Lowest: 0 = 1716053.12
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Total mean: 3691332.75, Average: 1845666.38
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz4_holiday_comparison_11.png
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] Visualization 4 completed
+[INFO] 2025-11-15 14:41:17 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 14:41:17 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 9 numeric columns: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 36
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Unemployment <-> Stockout_Events = 0.9675
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Unemployment <-> Overstock_Items = 0.9648
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Fuel_Price <-> Stockout_Events = 0.9635
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Fuel_Price <-> Overstock_Items = 0.9616
+[INFO] 2025-11-15 14:41:18 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_11.png
+[INFO] 2025-11-15 14:41:18 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 14:41:18 [analytics.views] [CHARTS] Total visualizations generated: 5
+[INFO] 2025-11-15 14:41:18 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 11
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 9 numeric columns
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Store: Mean=23.00, Median=23.00, Std=12.99
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Weekly_Sales: Mean=1740687.22, Median=1725850.49, Std=498108.40
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Holiday_Flag: Mean=0.10, Median=0.00, Std=0.29
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Temperature: Mean=61.50, Median=61.05, Std=15.57
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=2.87, Median=2.87, Std=0.19
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] CPI: Mean=214.23, Median=214.23, Std=1.96
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Unemployment: Mean=9.49, Median=9.49, Std=0.87
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Stockout_Events: Mean=12.43, Median=12.00, Std=6.50
+[INFO] 2025-11-15 14:43:02 [analytics.services.data_processor] [STATISTICS] Overstock_Items: Mean=42.86, Median=43.00, Std=16.30
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 11
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6840, 10), Columns: ['Store', 'Date', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Column analysis - Numeric: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items'], Date: ['Date']
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] === VISUALIZATION 1: Weekly Sales Trend (Line Chart) ===
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_LINE] Generating line chart: 'Weekly Sales Trend Over Time'
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_LINE] X-axis: Date, Y-axis: Weekly_Sales, Data points: 6840
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_LINE] Date range: 2020-01-12 00:00:00 to 2022-12-04 00:00:00
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_LINE] Trend: DECREASING by 64.36%
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_LINE] Weekly_Sales - Mean: 1740687.22, Min: 751623.09, Max: 3328908.08, Range: 2577284.99
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_LINE] Chart saved: viz1_sales_trend_11.png
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Visualization 1 completed
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] === VISUALIZATION 2: Sales by Store (Bar Chart) ===
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Total Sales by Store'
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] X-axis: Store, Y-axis: Weekly_Sales, Aggregation: sum
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Categories: 45, Showing: 20
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {2: 306968423.98, 1: 306359207.06, 3: 303760182.11}
+[WARNING] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Limited to top 20 categories out of 20
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Highest: 2 = 306968423.98, Lowest: 21 = 270145164.52
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Total sum: 5768212091.39, Average: 288410604.57
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz2_sales_by_store_11.png
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Visualization 2 completed
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] === VISUALIZATION 3: Temperature vs Sales (Scatter Plot) ===
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_SCATTER] Generating scatter plot: 'Impact of Temperature on Weekly Sales'
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_SCATTER] X-axis: Temperature, Y-axis: Weekly_Sales, Trendline: True
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_SCATTER] Data points: 6840 (removed 0 NaN values)
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_SCATTER] Trendline equation: y = 131.16x + 1732621.16
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_SCATTER] Correlation: 0.0041 (weak positive)
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_SCATTER] Chart saved: viz3_temp_vs_sales_11.png
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Visualization 3 completed
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] === VISUALIZATION 4: Holiday Comparison (Bar Chart) ===
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Sales Comparison: Holiday vs Non-Holiday'
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] X-axis: Holiday_Flag, Y-axis: Weekly_Sales, Aggregation: mean
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Categories: 2, Showing: 2
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {1: 1975279.6382461537, 0: 1716053.115828756}
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Highest: 1 = 1975279.64, Lowest: 0 = 1716053.12
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Total mean: 3691332.75, Average: 1845666.38
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz4_holiday_comparison_11.png
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] Visualization 4 completed
+[INFO] 2025-11-15 14:43:04 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 14:43:04 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 9 numeric columns: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 36
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Unemployment <-> Stockout_Events = 0.9675
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Unemployment <-> Overstock_Items = 0.9648
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Fuel_Price <-> Stockout_Events = 0.9635
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Fuel_Price <-> Overstock_Items = 0.9616
+[INFO] 2025-11-15 14:43:05 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_11.png
+[INFO] 2025-11-15 14:43:05 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 14:43:05 [analytics.views] [CHARTS] Total visualizations generated: 5
+[INFO] 2025-11-15 14:43:05 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 11
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 9 numeric columns
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Store: Mean=23.00, Median=23.00, Std=12.99
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Weekly_Sales: Mean=1740687.22, Median=1725850.49, Std=498108.40
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Holiday_Flag: Mean=0.10, Median=0.00, Std=0.29
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Temperature: Mean=61.50, Median=61.05, Std=15.57
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=2.87, Median=2.87, Std=0.19
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] CPI: Mean=214.23, Median=214.23, Std=1.96
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Unemployment: Mean=9.49, Median=9.49, Std=0.87
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Stockout_Events: Mean=12.43, Median=12.00, Std=6.50
+[INFO] 2025-11-15 14:44:53 [analytics.services.data_processor] [STATISTICS] Overstock_Items: Mean=42.86, Median=43.00, Std=16.30
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 11
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6840, 10), Columns: ['Store', 'Date', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] Column analysis - Numeric: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items'], Date: ['Date']
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] === VISUALIZATION 1: Weekly Sales Trend (Line Chart) ===
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_LINE] Generating line chart: 'Weekly Sales Trend Over Time'
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_LINE] X-axis: Date, Y-axis: Weekly_Sales, Data points: 6840
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_LINE] Date range: 2020-01-12 00:00:00 to 2022-12-04 00:00:00
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_LINE] Trend: DECREASING by 64.36%
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_LINE] Weekly_Sales - Mean: 1740687.22, Min: 751623.09, Max: 3328908.08, Range: 2577284.99
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_LINE] Chart saved: viz1_sales_trend_11.png
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] Visualization 1 completed
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] === VISUALIZATION 2: Sales by Store (Bar Chart) ===
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Total Sales by Store'
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] X-axis: Store, Y-axis: Weekly_Sales, Aggregation: sum
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Categories: 45, Showing: 20
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {2: 306968423.98, 1: 306359207.06, 3: 303760182.11}
+[WARNING] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Limited to top 20 categories out of 20
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Highest: 2 = 306968423.98, Lowest: 21 = 270145164.52
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Total sum: 5768212091.39, Average: 288410604.57
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz2_sales_by_store_11.png
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] Visualization 2 completed
+[INFO] 2025-11-15 14:45:00 [analytics.views] [CHARTS] === VISUALIZATION 3: Temperature vs Sales (Scatter Plot) ===
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_SCATTER] Generating scatter plot: 'Impact of Temperature on Weekly Sales'
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_SCATTER] X-axis: Temperature, Y-axis: Weekly_Sales, Trendline: True
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_SCATTER] Data points: 6840 (removed 0 NaN values)
+[INFO] 2025-11-15 14:45:00 [analytics.services.visualizer] [VIZ_SCATTER] Trendline equation: y = 131.16x + 1732621.16
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_SCATTER] Correlation: 0.0041 (weak positive)
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_SCATTER] Chart saved: viz3_temp_vs_sales_11.png
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] Visualization 3 completed
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] === VISUALIZATION 4: Holiday Comparison (Bar Chart) ===
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Sales Comparison: Holiday vs Non-Holiday'
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] X-axis: Holiday_Flag, Y-axis: Weekly_Sales, Aggregation: mean
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] Categories: 2, Showing: 2
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {1: 1975279.6382461537, 0: 1716053.115828756}
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] Highest: 1 = 1975279.64, Lowest: 0 = 1716053.12
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] Total mean: 3691332.75, Average: 1845666.38
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz4_holiday_comparison_11.png
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] Visualization 4 completed
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 9 numeric columns: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 36
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Unemployment <-> Stockout_Events = 0.9675
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Unemployment <-> Overstock_Items = 0.9648
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Fuel_Price <-> Stockout_Events = 0.9635
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Fuel_Price <-> Overstock_Items = 0.9616
+[INFO] 2025-11-15 14:45:01 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_11.png
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] Total visualizations generated: 5
+[INFO] 2025-11-15 14:45:01 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 11
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 9 numeric columns
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Store: Mean=23.00, Median=23.00, Std=12.99
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Weekly_Sales: Mean=1740687.22, Median=1725850.49, Std=498108.40
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Holiday_Flag: Mean=0.10, Median=0.00, Std=0.29
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Temperature: Mean=61.50, Median=61.05, Std=15.57
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=2.87, Median=2.87, Std=0.19
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] CPI: Mean=214.23, Median=214.23, Std=1.96
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Unemployment: Mean=9.49, Median=9.49, Std=0.87
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Stockout_Events: Mean=12.43, Median=12.00, Std=6.50
+[INFO] 2025-11-15 14:45:10 [analytics.services.data_processor] [STATISTICS] Overstock_Items: Mean=42.86, Median=43.00, Std=16.30
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 11
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6840, 10), Columns: ['Store', 'Date', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] Column analysis - Numeric: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items'], Date: ['Date']
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] === VISUALIZATION 1: Weekly Sales Trend (Line Chart) ===
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_LINE] Generating line chart: 'Weekly Sales Trend Over Time'
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_LINE] X-axis: Date, Y-axis: Weekly_Sales, Data points: 6840
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_LINE] Date range: 2020-01-12 00:00:00 to 2022-12-04 00:00:00
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_LINE] Trend: DECREASING by 64.36%
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_LINE] Weekly_Sales - Mean: 1740687.22, Min: 751623.09, Max: 3328908.08, Range: 2577284.99
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_LINE] Chart saved: viz1_sales_trend_11.png
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] Visualization 1 completed
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] === VISUALIZATION 2: Sales by Store (Bar Chart) ===
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Total Sales by Store'
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] X-axis: Store, Y-axis: Weekly_Sales, Aggregation: sum
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Categories: 45, Showing: 20
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {2: 306968423.98, 1: 306359207.06, 3: 303760182.11}
+[WARNING] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Limited to top 20 categories out of 20
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Highest: 2 = 306968423.98, Lowest: 21 = 270145164.52
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Total sum: 5768212091.39, Average: 288410604.57
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz2_sales_by_store_11.png
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] Visualization 2 completed
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] === VISUALIZATION 3: Temperature vs Sales (Scatter Plot) ===
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_SCATTER] Generating scatter plot: 'Impact of Temperature on Weekly Sales'
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_SCATTER] X-axis: Temperature, Y-axis: Weekly_Sales, Trendline: True
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_SCATTER] Data points: 6840 (removed 0 NaN values)
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_SCATTER] Trendline equation: y = 131.16x + 1732621.16
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_SCATTER] Correlation: 0.0041 (weak positive)
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_SCATTER] Chart saved: viz3_temp_vs_sales_11.png
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] Visualization 3 completed
+[INFO] 2025-11-15 14:45:11 [analytics.views] [CHARTS] === VISUALIZATION 4: Holiday Comparison (Bar Chart) ===
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Generating bar chart: 'Sales Comparison: Holiday vs Non-Holiday'
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] X-axis: Holiday_Flag, Y-axis: Weekly_Sales, Aggregation: mean
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Categories: 2, Showing: 2
+[INFO] 2025-11-15 14:45:11 [analytics.services.visualizer] [VIZ_BAR] Top 3 categories: {1: 1975279.6382461537, 0: 1716053.115828756}
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_BAR] Highest: 1 = 1975279.64, Lowest: 0 = 1716053.12
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_BAR] Total mean: 3691332.75, Average: 1845666.38
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_BAR] Chart saved: viz4_holiday_comparison_11.png
+[INFO] 2025-11-15 14:45:12 [analytics.views] [CHARTS] Visualization 4 completed
+[INFO] 2025-11-15 14:45:12 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 9 numeric columns: ['Store', 'Weekly_Sales', 'Holiday_Flag', 'Temperature', 'Fuel_Price', 'CPI', 'Unemployment', 'Stockout_Events', 'Overstock_Items']
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 36
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Fuel_Price <-> Unemployment = 0.9795
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Unemployment <-> Stockout_Events = 0.9675
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Unemployment <-> Overstock_Items = 0.9648
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Fuel_Price <-> Stockout_Events = 0.9635
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Fuel_Price <-> Overstock_Items = 0.9616
+[INFO] 2025-11-15 14:45:12 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_11.png
+[INFO] 2025-11-15 14:45:12 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 14:45:12 [analytics.views] [CHARTS] Total visualizations generated: 5
+[INFO] 2025-11-15 14:45:12 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 11
+[INFO] 2025-11-15 15:00:30 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:00:30 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:00:30 [analytics.views] [UPLOAD] Saved file with ID: 12
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data.csv
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:00:30 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 12 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 12 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:00:30 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 12
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:00:30 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 12
+[INFO] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:00:35 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:00:35 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:00:35 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:00:35 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:00:36 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_12.png
+[INFO] 2025-11-15 15:00:36 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:00:36 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:00:36 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 12
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:00:49 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 12
+[INFO] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:01:03 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:01:03 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:01:03 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:01:03 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:01:04 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_12.png
+[INFO] 2025-11-15 15:01:04 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:01:04 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:01:04 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 12
+[INFO] 2025-11-15 15:03:12 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 11
+[WARNING] 2025-11-15 15:03:12 [analytics.views] [CHARTS] Data not found in cache for CSV ID: 11
+[INFO] 2025-11-15 15:05:54 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:05:54 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:05:54 [analytics.views] [UPLOAD] Saved file with ID: 13
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data_womA3sx.csv
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:05:54 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 13 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 13 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:05:54 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 13
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:05:54 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 13
+[INFO] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:05:56 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:05:56 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:05:56 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:05:56 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:05:57 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_13.png
+[INFO] 2025-11-15 15:05:57 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:05:57 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:05:57 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 13
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:06:02 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 13
+[INFO] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:06:05 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:06:05 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:06:05 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:06:05 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:06:06 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_13.png
+[INFO] 2025-11-15 15:06:06 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:06:06 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:06:06 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 13
+[INFO] 2025-11-15 15:06:39 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 13
+[WARNING] 2025-11-15 15:06:39 [analytics.views] [CHARTS] Data not found in cache for CSV ID: 13
+[INFO] 2025-11-15 15:06:46 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:06:46 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:06:46 [analytics.views] [UPLOAD] Saved file with ID: 14
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data_JnlLTiV.csv
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:06:46 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 14 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 14 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:06:46 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 14
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:06:46 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 14
+[INFO] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:06:48 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:06:48 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:06:48 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:06:48 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:06:49 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_14.png
+[INFO] 2025-11-15 15:06:49 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:06:49 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:06:49 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 14
+[INFO] 2025-11-15 15:13:05 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:13:05 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:13:05 [analytics.views] [UPLOAD] Saved file with ID: 15
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data_56RdeKP.csv
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:13:05 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 15 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 15 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:13:05 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 15
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:13:05 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 15
+[INFO] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:13:07 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:13:07 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:13:07 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:13:07 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:13:08 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_15.png
+[INFO] 2025-11-15 15:13:08 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:13:08 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:13:08 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 15
+[INFO] 2025-11-15 15:17:02 [analytics.views] [COMPREHENSIVE_DASHBOARD] Starting dashboard generation for CSV ID: 15
+[WARNING] 2025-11-15 15:17:02 [analytics.views] [COMPREHENSIVE_DASHBOARD] Data not found in cache for CSV ID: 15
+[INFO] 2025-11-15 15:30:20 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:30:20 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:30:20 [analytics.views] [UPLOAD] Saved file with ID: 16
+[INFO] 2025-11-15 15:30:20 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data_QzO5T7f.csv
+[INFO] 2025-11-15 15:30:20 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:30:20 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:30:20 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:30:21 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 16 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 16 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:30:21 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 16
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:30:21 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 16
+[INFO] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:30:23 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:30:23 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:30:23 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:30:23 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:30:24 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_16.png
+[INFO] 2025-11-15 15:30:24 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:30:24 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:30:24 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 16
+[INFO] 2025-11-15 15:45:44 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:45:44 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:45:44 [analytics.views] [UPLOAD] Saved file with ID: 17
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data.csv
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:45:44 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 17 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 17 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:45:44 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 17
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:45:44 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 17
+[INFO] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:45:46 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:45:46 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:45:46 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:45:46 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:45:47 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_17.png
+[INFO] 2025-11-15 15:45:47 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:45:47 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:45:47 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 17
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:46:00 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 17
+[INFO] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:46:04 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:46:04 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:46:04 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:46:04 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:46:05 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_17.png
+[INFO] 2025-11-15 15:46:05 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:46:05 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:46:05 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 17
+[INFO] 2025-11-15 15:46:17 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 17
+[WARNING] 2025-11-15 15:46:17 [analytics.views] [CHARTS] Data not found in cache for CSV ID: 17
+[INFO] 2025-11-15 15:46:23 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:46:23 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:46:23 [analytics.views] [UPLOAD] Saved file with ID: 18
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data_NUSDsv7.csv
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:46:23 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 18 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 18 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:46:23 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 18
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:46:23 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 18
+[INFO] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:46:24 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:46:24 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:46:24 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:46:24 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:46:25 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_18.png
+[INFO] 2025-11-15 15:46:25 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:46:25 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:46:25 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 18
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:46:27 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:51:15 [analytics.views] [UPLOAD] CSV upload initiated
+[INFO] 2025-11-15 15:51:15 [analytics.views] [UPLOAD] File: comprehensive_retail_data.csv, Size: 1276343 bytes (1246.43 KB)
+[INFO] 2025-11-15 15:51:15 [analytics.views] [UPLOAD] Saved file with ID: 19
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [CSV_PARSE] Starting CSV parsing: /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/media/uploads/comprehensive_retail_data_TJVOuJg.csv
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [CSV_PARSE] Successfully loaded CSV - Rows: 6000, Columns: 40
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [CSV_PARSE] Column names: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [CSV_PARSE] Data types: {'Date': dtype('O'), 'Week': dtype('int64'), 'Month': dtype('int64'), 'Quarter': dtype('int64'), 'Year': dtype('int64'), 'Is_Weekend': dtype('int64'), 'Is_Holiday_Season': dtype('int64'), 'Store_ID': dtype('int64'), 'Store_Type': dtype('O'), 'Store_Size_SqFt': dtype('int64'), 'Competition_Nearby': dtype('int64'), 'Location_Rating': dtype('float64'), 'Product_ID': dtype('int64'), 'Category': dtype('O'), 'Unit_Cost': dtype('float64'), 'Unit_Price': dtype('float64'), 'Fuel_Price': dtype('float64'), 'Unemployment_Rate': dtype('float64'), 'CPI': dtype('float64'), 'Promotion_Type': dtype('O'), 'Promotion_Multiplier': dtype('float64'), 'Forecasted_Demand': dtype('float64'), 'Actual_Demand': dtype('float64'), 'Forecast_Accuracy': dtype('float64'), 'Demand_Volatility': dtype('float64'), 'Stock_Level': dtype('int64'), 'Optimal_Stock': dtype('int64'), 'Stock_Status': dtype('O'), 'Holding_Cost': dtype('float64'), 'Stockout_Units': dtype('float64'), 'Stockout_Cost': dtype('float64'), 'Actual_Sales': dtype('float64'), 'Revenue': dtype('float64'), 'Cost': dtype('float64'), 'Profit': dtype('float64'), 'Profit_Margin': dtype('float64'), 'Sales_Variance_Pct': dtype('float64'), 'Lost_Sales': dtype('float64'), 'Inventory_Turnover': dtype('float64'), 'Stock_To_Sales_Ratio': dtype('float64')}
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [CSV_PARSE] Converted 'Date' to datetime - Range: 2023-01-01 00:00:00 to 2024-12-31 00:00:00
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [CSV_PARSE] No missing values detected
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:51:15 [analytics.views] [UPLOAD] Metadata updated - Columns: 40, Rows: 6000
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 19 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [DATA_CACHE] Stored dataframe for CSV ID 19 - Shape: (6000, 40), Memory: 3037.53 KB
+[INFO] 2025-11-15 15:51:15 [analytics.views] [UPLOAD] Upload completed successfully for CSV ID: 19
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:51:15 [analytics.services.data_processor] [METADATA] Extracted metadata - Numeric cols: 35, Categorical cols: 4
+[INFO] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 19
+[INFO] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:51:16 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:51:16 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:51:16 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:51:16 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:51:17 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_19.png
+[INFO] 2025-11-15 15:51:17 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:51:17 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:51:17 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 19
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Calculating summary statistics for numeric columns
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Calculated statistics for 35 numeric columns
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Week: Mean=26.45, Median=26.00, Std=14.99
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Month: Mean=6.52, Median=7.00, Std=3.43
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Quarter: Mean=2.50, Median=3.00, Std=1.11
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Year: Mean=2023.51, Median=2024.00, Std=0.50
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Is_Weekend: Mean=0.40, Median=0.00, Std=0.49
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Is_Holiday_Season: Mean=0.34, Median=0.00, Std=0.47
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Store_ID: Mean=10.53, Median=10.00, Std=5.74
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Store_Size_SqFt: Mean=108430.15, Median=117969.00, Std=28990.04
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Competition_Nearby: Mean=0.90, Median=1.00, Std=0.83
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Location_Rating: Mean=3.87, Median=3.80, Std=0.62
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Product_ID: Mean=25.34, Median=25.00, Std=14.49
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Unit_Cost: Mean=228.19, Median=200.45, Std=140.79
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Unit_Price: Mean=317.31, Median=308.38, Std=197.15
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Fuel_Price: Mean=3.68, Median=3.68, Std=0.25
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Unemployment_Rate: Mean=5.01, Median=5.00, Std=1.11
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] CPI: Mean=283.67, Median=283.69, Std=2.11
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Promotion_Multiplier: Mean=1.47, Median=1.50, Std=0.25
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Forecasted_Demand: Mean=29.44, Median=26.94, Std=14.66
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Actual_Demand: Mean=24.99, Median=23.34, Std=11.42
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Forecast_Accuracy: Mean=0.86, Median=0.89, Std=0.12
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Demand_Volatility: Mean=0.36, Median=0.40, Std=0.11
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Stock_Level: Mean=33.63, Median=29.00, Std=21.24
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Optimal_Stock: Mean=29.99, Median=28.00, Std=13.71
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Holding_Cost: Mean=0.18, Median=0.16, Std=0.12
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Stockout_Units: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Stockout_Cost: Mean=5.30, Median=0.00, Std=29.75
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Actual_Sales: Mean=24.64, Median=23.00, Std=11.34
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Revenue: Mean=7793.63, Median=6118.60, Std=6494.71
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Cost: Mean=5581.44, Median=4458.55, Std=4557.52
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Profit: Mean=2206.71, Median=1556.30, Std=2132.75
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Profit_Margin: Mean=28.02, Median=28.00, Std=8.02
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Sales_Variance_Pct: Mean=-14.41, Median=-11.30, Std=11.80
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Lost_Sales: Mean=0.35, Median=0.00, Std=1.98
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Inventory_Turnover: Mean=0.79, Median=0.80, Std=0.15
+[INFO] 2025-11-15 15:51:20 [analytics.services.data_processor] [STATISTICS] Stock_To_Sales_Ratio: Mean=1.35, Median=1.26, Std=0.48
+[INFO] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Starting visualization generation for CSV ID: 19
+[INFO] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Retrieved dataframe - Shape: (6000, 40), Columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Column analysis - Numeric: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio'], Date: ['Date']
+[WARNING] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Skipped Visualization 1: Missing date column or Weekly_Sales
+[WARNING] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Skipped Visualization 2: Missing Store or Weekly_Sales
+[WARNING] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Skipped Visualization 3: Missing Temperature or Weekly_Sales
+[WARNING] 2025-11-15 15:51:21 [analytics.views] [CHARTS] Skipped Visualization 4: Missing Holiday_Flag or Weekly_Sales
+[INFO] 2025-11-15 15:51:21 [analytics.views] [CHARTS] === VISUALIZATION 5: Correlation Heatmap ===
+[INFO] 2025-11-15 15:51:21 [analytics.services.visualizer] [VIZ_HEATMAP] Generating correlation heatmap: 'Correlation Matrix - Key Business Metrics'
+[INFO] 2025-11-15 15:51:21 [analytics.services.visualizer] [VIZ_HEATMAP] Analyzing 35 numeric columns: ['Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Total correlation pairs: 595
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Strongest correlation: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Top 1: Stockout_Units <-> Lost_Sales = 1.0000
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Top 2: Forecast_Accuracy <-> Sales_Variance_Pct = 1.0000
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Top 3: Actual_Demand <-> Optimal_Stock = 0.9998
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Top 4: Stock_Level <-> Holding_Cost = 0.9996
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Top 5: Stockout_Units <-> Stockout_Cost = 0.9995
+[INFO] 2025-11-15 15:51:22 [analytics.services.visualizer] [VIZ_HEATMAP] Chart saved: viz5_correlation_heatmap_19.png
+[INFO] 2025-11-15 15:51:22 [analytics.views] [CHARTS] Visualization 5 completed
+[INFO] 2025-11-15 15:51:22 [analytics.views] [CHARTS] Total visualizations generated: 1
+[INFO] 2025-11-15 15:51:22 [analytics.views] [CHARTS] Visualization generation completed for CSV ID: 19
+[INFO] 2025-11-15 15:52:18 [analytics.views] [COMPREHENSIVE_DASHBOARD] Starting dashboard generation for CSV ID: 19
+[INFO] 2025-11-15 15:52:18 [analytics.views] [COMPREHENSIVE_DASHBOARD] Retrieved dataframe - Shape: (6000, 40)
+[INFO] 2025-11-15 15:52:18 [analytics.views] [COMPREHENSIVE_DASHBOARD] Available columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:52:18 [analytics.views] [SALES ANALYSIS] === PROBLEM 1: DECLINING SALES - 5 VISUALIZATIONS ===
+[INFO] 2025-11-15 15:52:19 [analytics.views] [SALES] Viz 1: Sales Trend - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [SALES] Viz 2: Store Performance - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [SALES] Viz 3: Holiday Impact - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [SALES] Viz 4: External Factors - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [SALES] Viz 5: Category Performance - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [INVENTORY ANALYSIS] === PROBLEM 2: INVENTORY MISMANAGEMENT - 5 VISUALIZATIONS ===
+[INFO] 2025-11-15 15:52:19 [analytics.views] [INVENTORY] Viz 1: Stockout/Overstock - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [INVENTORY] Viz 2: Lost Sales - Complete
+[INFO] 2025-11-15 15:52:19 [analytics.views] [INVENTORY] Viz 3: Forecast Accuracy - Complete
+[INFO] 2025-11-15 15:52:20 [analytics.views] [INVENTORY] Viz 4: Inventory Costs - Complete
+[INFO] 2025-11-15 15:52:20 [analytics.views] [INVENTORY] Viz 5: Inventory Distribution - Complete
+[INFO] 2025-11-15 15:52:20 [analytics.views] [COMPREHENSIVE_DASHBOARD] Generated 5 sales visualizations
+[INFO] 2025-11-15 15:52:20 [analytics.views] [COMPREHENSIVE_DASHBOARD] Generated 5 inventory visualizations
+[INFO] 2025-11-15 15:53:09 [analytics.views] [COMPREHENSIVE_DASHBOARD] Starting dashboard generation for CSV ID: 19
+[INFO] 2025-11-15 15:53:09 [analytics.views] [COMPREHENSIVE_DASHBOARD] Retrieved dataframe - Shape: (6000, 40)
+[INFO] 2025-11-15 15:53:09 [analytics.views] [COMPREHENSIVE_DASHBOARD] Available columns: ['Date', 'Week', 'Month', 'Quarter', 'Year', 'Is_Weekend', 'Is_Holiday_Season', 'Store_ID', 'Store_Type', 'Store_Size_SqFt', 'Competition_Nearby', 'Location_Rating', 'Product_ID', 'Category', 'Unit_Cost', 'Unit_Price', 'Fuel_Price', 'Unemployment_Rate', 'CPI', 'Promotion_Type', 'Promotion_Multiplier', 'Forecasted_Demand', 'Actual_Demand', 'Forecast_Accuracy', 'Demand_Volatility', 'Stock_Level', 'Optimal_Stock', 'Stock_Status', 'Holding_Cost', 'Stockout_Units', 'Stockout_Cost', 'Actual_Sales', 'Revenue', 'Cost', 'Profit', 'Profit_Margin', 'Sales_Variance_Pct', 'Lost_Sales', 'Inventory_Turnover', 'Stock_To_Sales_Ratio']
+[INFO] 2025-11-15 15:53:09 [analytics.views] [SALES ANALYSIS] === PROBLEM 1: DECLINING SALES - 5 VISUALIZATIONS ===
+[INFO] 2025-11-15 15:53:10 [analytics.views] [SALES] Viz 1: Sales Trend - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [SALES] Viz 2: Store Performance - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [SALES] Viz 3: Holiday Impact - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [SALES] Viz 4: External Factors - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [SALES] Viz 5: Category Performance - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [INVENTORY ANALYSIS] === PROBLEM 2: INVENTORY MISMANAGEMENT - 5 VISUALIZATIONS ===
+[INFO] 2025-11-15 15:53:10 [analytics.views] [INVENTORY] Viz 1: Stockout/Overstock - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [INVENTORY] Viz 2: Lost Sales - Complete
+[INFO] 2025-11-15 15:53:10 [analytics.views] [INVENTORY] Viz 3: Forecast Accuracy - Complete
+[INFO] 2025-11-15 15:53:11 [analytics.views] [INVENTORY] Viz 4: Inventory Costs - Complete
+[INFO] 2025-11-15 15:53:11 [analytics.views] [INVENTORY] Viz 5: Inventory Distribution - Complete
+[INFO] 2025-11-15 15:53:11 [analytics.views] [COMPREHENSIVE_DASHBOARD] Generated 5 sales visualizations
+[INFO] 2025-11-15 15:53:11 [analytics.views] [COMPREHENSIVE_DASHBOARD] Generated 5 inventory visualizations

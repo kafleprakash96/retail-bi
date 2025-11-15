@@ -1,0 +1,306 @@
+// ============================================================================
+// POWER BI DAX MEASURES FOR RETAIL ANALYTICS
+// Copy and paste these measures into Power BI Desktop
+// ============================================================================
+
+// ============ SALES METRICS ============
+
+Total_Revenue = SUM('comprehensive_retail_data'[Revenue])
+
+Total_Profit = SUM('comprehensive_retail_data'[Profit])
+
+Avg_Profit_Margin = AVERAGE('comprehensive_retail_data'[Profit_Margin])
+
+Total_Sales_Units = SUM('comprehensive_retail_data'[Actual_Sales])
+
+Revenue_Growth_MoM = 
+VAR CurrentRevenue = [Total_Revenue]
+VAR PreviousMonth = CALCULATE([Total_Revenue], DATEADD('comprehensive_retail_data'[Date], -1, MONTH))
+RETURN DIVIDE(CurrentRevenue - PreviousMonth, PreviousMonth, 0) * 100
+
+Revenue_vs_LastYear = 
+VAR CurrentRevenue = [Total_Revenue]
+VAR LastYear = CALCULATE([Total_Revenue], DATEADD('comprehensive_retail_data'[Date], -1, YEAR))
+RETURN DIVIDE(CurrentRevenue - LastYear, LastYear, 0) * 100
+
+Sales_MA7 = 
+AVERAGEX(
+    DATESINPERIOD('comprehensive_retail_data'[Date], LASTDATE('comprehensive_retail_data'[Date]), -7, DAY),
+    [Total_Revenue]
+)
+
+Sales_MA30 = 
+AVERAGEX(
+    DATESINPERIOD('comprehensive_retail_data'[Date], LASTDATE('comprehensive_retail_data'[Date]), -30, DAY),
+    [Total_Revenue]
+)
+
+Avg_Transaction_Value = DIVIDE([Total_Revenue], [Total_Sales_Units], 0)
+
+// ============ SALES DECLINE METRICS ============
+
+Avg_Sales_Variance = AVERAGE('comprehensive_retail_data'[Sales_Variance_Pct])
+
+Declining_Stores_Count = 
+CALCULATE(
+    DISTINCTCOUNT('comprehensive_retail_data'[Store_ID]),
+    'comprehensive_retail_data'[Sales_Variance_Pct] < -10
+)
+
+Critical_Decline_Stores = 
+CALCULATE(
+    DISTINCTCOUNT('comprehensive_retail_data'[Store_ID]),
+    'comprehensive_retail_data'[Sales_Variance_Pct] < -20
+)
+
+Pct_Declining_Stores = 
+DIVIDE(
+    [Declining_Stores_Count],
+    DISTINCTCOUNT('comprehensive_retail_data'[Store_ID]),
+    0
+) * 100
+
+// ============ INVENTORY METRICS ============
+
+Total_Lost_Sales = SUM('comprehensive_retail_data'[Lost_Sales])
+
+Stockout_Cost_Total = SUM('comprehensive_retail_data'[Stockout_Cost])
+
+Holding_Cost_Total = SUM('comprehensive_retail_data'[Holding_Cost])
+
+Total_Inventory_Cost = [Stockout_Cost_Total] + [Holding_Cost_Total]
+
+Avg_Forecast_Accuracy = AVERAGE('comprehensive_retail_data'[Forecast_Accuracy]) * 100
+
+Inventory_Turnover_Avg = AVERAGE('comprehensive_retail_data'[Inventory_Turnover])
+
+Stock_To_Sales_Ratio_Avg = AVERAGE('comprehensive_retail_data'[Stock_To_Sales_Ratio])
+
+Stockout_Rate = 
+DIVIDE(
+    CALCULATE(COUNTROWS('comprehensive_retail_data'), 'comprehensive_retail_data'[Stock_Status] = "Stockout"),
+    COUNTROWS('comprehensive_retail_data'),
+    0
+) * 100
+
+Overstock_Rate = 
+DIVIDE(
+    CALCULATE(COUNTROWS('comprehensive_retail_data'), 'comprehensive_retail_data'[Stock_Status] = "Overstock"),
+    COUNTROWS('comprehensive_retail_data'),
+    0
+) * 100
+
+Optimal_Stock_Rate = 
+DIVIDE(
+    CALCULATE(COUNTROWS('comprehensive_retail_data'), 'comprehensive_retail_data'[Stock_Status] = "Optimal"),
+    COUNTROWS('comprehensive_retail_data'),
+    0
+) * 100
+
+Avg_Stockout_Units = AVERAGE('comprehensive_retail_data'[Stockout_Units])
+
+Total_Stockout_Units = SUM('comprehensive_retail_data'[Stockout_Units])
+
+Forecast_Error_Rate = (1 - ([Avg_Forecast_Accuracy] / 100)) * 100
+
+// ============ EXTERNAL FACTORS ============
+
+Avg_Fuel_Price = AVERAGE('comprehensive_retail_data'[Fuel_Price])
+
+Avg_CPI = AVERAGE('comprehensive_retail_data'[CPI])
+
+Avg_Unemployment = AVERAGE('comprehensive_retail_data'[Unemployment_Rate])
+
+Fuel_Price_Change = 
+VAR CurrentFuel = [Avg_Fuel_Price]
+VAR PreviousMonth = CALCULATE([Avg_Fuel_Price], DATEADD('comprehensive_retail_data'[Date], -1, MONTH))
+RETURN DIVIDE(CurrentFuel - PreviousMonth, PreviousMonth, 0) * 100
+
+// ============ HOLIDAY IMPACT ============
+
+Holiday_Revenue = 
+CALCULATE(
+    [Total_Revenue],
+    'comprehensive_retail_data'[Is_Holiday_Season] = 1
+)
+
+Regular_Revenue = 
+CALCULATE(
+    [Total_Revenue],
+    'comprehensive_retail_data'[Is_Holiday_Season] = 0
+)
+
+Holiday_Lift = 
+DIVIDE([Holiday_Revenue], [Regular_Revenue], 0) - 1
+
+Holiday_Sales_Count = 
+CALCULATE(
+    COUNTROWS('comprehensive_retail_data'),
+    'comprehensive_retail_data'[Is_Holiday_Season] = 1
+)
+
+// ============ STORE PERFORMANCE ============
+
+Store_Count = DISTINCTCOUNT('comprehensive_retail_data'[Store_ID])
+
+Category_Count = DISTINCTCOUNT('comprehensive_retail_data'[Category])
+
+Avg_Store_Size = AVERAGE('comprehensive_retail_data'[Store_Size_SqFt])
+
+Revenue_Per_SqFt = DIVIDE([Total_Revenue], [Avg_Store_Size], 0)
+
+Top_Store_Revenue = 
+CALCULATE(
+    [Total_Revenue],
+    TOPN(1, ALL('comprehensive_retail_data'[Store_ID]), [Total_Revenue], DESC)
+)
+
+Bottom_Store_Revenue = 
+CALCULATE(
+    [Total_Revenue],
+    TOPN(1, ALL('comprehensive_retail_data'[Store_ID]), [Total_Revenue], ASC)
+)
+
+// ============ PROMOTION METRICS ============
+
+Avg_Promotion_Multiplier = AVERAGE('comprehensive_retail_data'[Promotion_Multiplier])
+
+Promoted_Sales_Revenue = 
+CALCULATE(
+    [Total_Revenue],
+    'comprehensive_retail_data'[Promotion_Multiplier] > 1
+)
+
+Non_Promoted_Revenue = 
+CALCULATE(
+    [Total_Revenue],
+    'comprehensive_retail_data'[Promotion_Multiplier] = 1
+)
+
+Promotion_Effectiveness = 
+DIVIDE([Promoted_Sales_Revenue], [Non_Promoted_Revenue], 0)
+
+// ============ DEMAND METRICS ============
+
+Avg_Forecasted_Demand = AVERAGE('comprehensive_retail_data'[Forecasted_Demand])
+
+Avg_Actual_Demand = AVERAGE('comprehensive_retail_data'[Actual_Demand])
+
+Demand_Fulfillment_Rate = DIVIDE([Avg_Actual_Demand], [Avg_Forecasted_Demand], 0) * 100
+
+Avg_Demand_Volatility = AVERAGE('comprehensive_retail_data'[Demand_Volatility])
+
+// ============ CONDITIONAL FORMATTING HELPERS ============
+
+Sales_Variance_Color = 
+SWITCH(
+    TRUE(),
+    [Avg_Sales_Variance] < -20, "Red",
+    [Avg_Sales_Variance] < -10, "Orange",
+    [Avg_Sales_Variance] < 0, "Yellow",
+    "Green"
+)
+
+Stockout_Severity = 
+SWITCH(
+    TRUE(),
+    [Stockout_Rate] > 10, "Critical",
+    [Stockout_Rate] > 5, "High",
+    [Stockout_Rate] > 2, "Medium",
+    "Low"
+)
+
+// ============ TREND INDICATORS ============
+
+Revenue_Trend_Arrow = 
+IF([Revenue_Growth_MoM] > 0, "↑", IF([Revenue_Growth_MoM] < 0, "↓", "→"))
+
+Inventory_Health_Status = 
+SWITCH(
+    TRUE(),
+    [Stockout_Rate] > 5 || [Overstock_Rate] > 15, "Poor",
+    [Stockout_Rate] > 2 || [Overstock_Rate] > 10, "Fair",
+    "Good"
+)
+
+// ============ RANKING MEASURES ============
+
+Store_Revenue_Rank = 
+RANKX(
+    ALL('comprehensive_retail_data'[Store_ID]),
+    [Total_Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Category_Performance_Rank = 
+RANKX(
+    ALL('comprehensive_retail_data'[Category]),
+    [Total_Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+// ============ TIME INTELLIGENCE ============
+
+YTD_Revenue = TOTALYTD([Total_Revenue], 'comprehensive_retail_data'[Date])
+
+QTD_Revenue = TOTALQTD([Total_Revenue], 'comprehensive_retail_data'[Date])
+
+MTD_Revenue = TOTALMTD([Total_Revenue], 'comprehensive_retail_data'[Date])
+
+Revenue_Same_Period_Last_Year = 
+CALCULATE(
+    [Total_Revenue],
+    SAMEPERIODLASTYEAR('comprehensive_retail_data'[Date])
+)
+
+// ============ CALCULATED COLUMNS (Add these in Power Query or Model View) ============
+
+// Sales_Performance_Category (Calculated Column)
+// Sales_Performance_Category = 
+// SWITCH(
+//     TRUE(),
+//     'comprehensive_retail_data'[Sales_Variance_Pct] < -20, "Critical Decline",
+//     'comprehensive_retail_data'[Sales_Variance_Pct] < -10, "Moderate Decline",
+//     'comprehensive_retail_data'[Sales_Variance_Pct] < 0, "Slight Decline",
+//     "Growth"
+// )
+
+// Inventory_Health_Category (Calculated Column)
+// Inventory_Health_Category = 
+// IF(
+//     'comprehensive_retail_data'[Stock_Status] = "Stockout", "Stockout",
+//     IF('comprehensive_retail_data'[Stock_Status] = "Overstock", "Overstock", "Optimal")
+// )
+
+// Holiday_Label (Calculated Column)
+// Holiday_Label = IF('comprehensive_retail_data'[Is_Holiday_Season] = 1, "Holiday", "Regular")
+
+// Store_Size_Category (Calculated Column)
+// Store_Size_Category = 
+// SWITCH(
+//     TRUE(),
+//     'comprehensive_retail_data'[Store_Size_SqFt] < 80000, "Small",
+//     'comprehensive_retail_data'[Store_Size_SqFt] < 120000, "Medium",
+//     "Large"
+// )
+
+// Recommendations (Calculated Column)
+// Recommendations = 
+// VAR SalesVar = 'comprehensive_retail_data'[Sales_Variance_Pct]
+// VAR StockStatus = 'comprehensive_retail_data'[Stock_Status]
+// VAR ForecastAcc = 'comprehensive_retail_data'[Forecast_Accuracy]
+// RETURN
+// SWITCH(
+//     TRUE(),
+//     SalesVar < -20 && StockStatus = "Stockout", "CRITICAL: Improve inventory + boost marketing",
+//     SalesVar < -20, "URGENT: Launch promotional campaigns",
+//     StockStatus = "Stockout" && 'comprehensive_retail_data'[Stockout_Units] > 5, "URGENT: Increase stock levels",
+//     StockStatus = "Overstock", "WARNING: Reduce orders, run clearance sales",
+//     ForecastAcc < 0.7, "WARNING: Improve demand forecasting",
+//     'comprehensive_retail_data'[Profit_Margin] < 20, "REVIEW: Optimize pricing",
+//     "HEALTHY: Monitor trends"
+// )

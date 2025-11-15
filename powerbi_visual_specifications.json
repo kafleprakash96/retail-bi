@@ -1,0 +1,405 @@
+{
+  "dashboard_metadata": {
+    "title": "Retail Analytics Dashboard",
+    "version": "1.0",
+    "created_date": "2025-11-15",
+    "dataset": "comprehensive_retail_data.csv",
+    "total_rows": 6000,
+    "total_columns": 40,
+    "date_range": "2023-01-01 to 2024-12-31"
+  },
+  
+  "pages": [
+    {
+      "page_name": "Sales Decline Analysis",
+      "page_number": 1,
+      "theme": "Sales Performance",
+      "primary_color": "#C73E1D",
+      
+      "kpi_cards": [
+        {
+          "title": "Total Revenue",
+          "measure": "Total_Revenue",
+          "format": "$#,##0",
+          "trend_indicator": "Revenue_Growth_MoM",
+          "position": {"x": 0, "y": 0, "width": 200, "height": 100}
+        },
+        {
+          "title": "Total Profit",
+          "measure": "Total_Profit",
+          "format": "$#,##0",
+          "position": {"x": 220, "y": 0, "width": 200, "height": 100}
+        },
+        {
+          "title": "Profit Margin",
+          "measure": "Avg_Profit_Margin",
+          "format": "0.0%",
+          "position": {"x": 440, "y": 0, "width": 200, "height": 100}
+        },
+        {
+          "title": "Revenue Growth",
+          "measure": "Revenue_Growth_MoM",
+          "format": "+0.0%;-0.0%",
+          "position": {"x": 660, "y": 0, "width": 200, "height": 100}
+        }
+      ],
+      
+      "visualizations": [
+        {
+          "visual_id": "sales_trend_line",
+          "type": "Line Chart",
+          "title": "Sales Trend with Moving Average",
+          "position": {"x": 0, "y": 120, "width": 600, "height": 300},
+          "data": {
+            "x_axis": {"field": "Date", "aggregation": "Day"},
+            "y_axis": [
+              {"field": "Total_Revenue", "color": "#2E86AB", "line_width": 2},
+              {"field": "Sales_MA7", "color": "#C73E1D", "line_style": "dashed"}
+            ]
+          },
+          "formatting": {
+            "show_data_labels": false,
+            "show_gridlines": true,
+            "legend_position": "top"
+          }
+        },
+        {
+          "visual_id": "store_performance_bar",
+          "type": "Bar Chart",
+          "title": "Top/Bottom Store Performance",
+          "position": {"x": 620, "y": 120, "width": 400, "height": 300},
+          "data": {
+            "y_axis": {"field": "Store_ID", "top_n": 15},
+            "x_axis": [
+              {"field": "Total_Revenue", "color": "#2E86AB"},
+              {"field": "Total_Profit", "color": "#6A994E"}
+            ],
+            "sort": {"field": "Total_Revenue", "order": "DESC"}
+          }
+        },
+        {
+          "visual_id": "holiday_impact_column",
+          "type": "Clustered Column Chart",
+          "title": "Holiday vs Regular Period Sales",
+          "position": {"x": 0, "y": 440, "width": 300, "height": 250},
+          "data": {
+            "x_axis": {"field": "Holiday_Label"},
+            "y_axis": {"field": "Total_Revenue", "aggregation": "Average"},
+            "colors": {"Holiday": "#6A994E", "Regular": "#C73E1D"}
+          }
+        },
+        {
+          "visual_id": "external_factors_scatter",
+          "type": "Scatter Chart",
+          "title": "External Factors Impact on Sales",
+          "position": {"x": 320, "y": 440, "width": 350, "height": 250},
+          "data": {
+            "x_axis": {"field": "Fuel_Price"},
+            "y_axis": {"field": "Total_Revenue"},
+            "size": {"field": "Avg_CPI"},
+            "color": {"field": "Avg_Unemployment"}
+          }
+        },
+        {
+          "visual_id": "category_performance_donut",
+          "type": "Donut Chart",
+          "title": "Revenue by Category",
+          "position": {"x": 690, "y": 440, "width": 330, "height": 250},
+          "data": {
+            "legend": {"field": "Category"},
+            "values": {"field": "Total_Revenue"}
+          },
+          "formatting": {
+            "show_percentages": true,
+            "detail_labels": true
+          }
+        },
+        {
+          "visual_id": "sales_variance_matrix",
+          "type": "Matrix",
+          "title": "Sales Variance by Store",
+          "position": {"x": 0, "y": 710, "width": 1020, "height": 200},
+          "data": {
+            "rows": ["Store_Type", "Store_ID"],
+            "values": [{"field": "Avg_Sales_Variance", "format": "0.0%"}]
+          },
+          "conditional_formatting": {
+            "field": "Avg_Sales_Variance",
+            "color_scale": {
+              "minimum": {"value": -20, "color": "#C73E1D"},
+              "center": {"value": 0, "color": "#FFFF00"},
+              "maximum": {"value": 10, "color": "#6A994E"}
+            }
+          }
+        }
+      ],
+      
+      "slicers": [
+        {"field": "Date", "type": "Timeline", "position": {"x": 1040, "y": 120, "width": 200, "height": 100}},
+        {"field": "Store_Type", "type": "Dropdown", "position": {"x": 1040, "y": 240, "width": 200, "height": 80}},
+        {"field": "Category", "type": "List", "position": {"x": 1040, "y": 340, "width": 200, "height": 150}}
+      ]
+    },
+    
+    {
+      "page_name": "Inventory Management",
+      "page_number": 2,
+      "theme": "Inventory Health",
+      "primary_color": "#F77F00",
+      
+      "kpi_cards": [
+        {
+          "title": "Stockout Rate",
+          "measure": "Stockout_Rate",
+          "format": "0.0%",
+          "threshold": {"warning": 5, "critical": 10},
+          "position": {"x": 0, "y": 0, "width": 200, "height": 100}
+        },
+        {
+          "title": "Overstock Rate",
+          "measure": "Overstock_Rate",
+          "format": "0.0%",
+          "position": {"x": 220, "y": 0, "width": 200, "height": 100}
+        },
+        {
+          "title": "Lost Sales",
+          "measure": "Total_Lost_Sales",
+          "format": "#,##0",
+          "position": {"x": 440, "y": 0, "width": 200, "height": 100}
+        },
+        {
+          "title": "Forecast Accuracy",
+          "measure": "Avg_Forecast_Accuracy",
+          "format": "0.0%",
+          "position": {"x": 660, "y": 0, "width": 200, "height": 100}
+        }
+      ],
+      
+      "visualizations": [
+        {
+          "visual_id": "stock_status_area",
+          "type": "Area Chart",
+          "title": "Stock Status Trend Over Time",
+          "position": {"x": 0, "y": 120, "width": 600, "height": 300},
+          "data": {
+            "x_axis": {"field": "Date", "aggregation": "Week"},
+            "y_axis": {"field": "Count", "stacked": true},
+            "legend": {"field": "Stock_Status"},
+            "colors": {
+              "Stockout": "#C73E1D",
+              "Overstock": "#F77F00",
+              "Optimal": "#6A994E"
+            }
+          }
+        },
+        {
+          "visual_id": "lost_sales_bar",
+          "type": "Bar Chart",
+          "title": "Lost Sales by Category",
+          "position": {"x": 620, "y": 120, "width": 400, "height": 300},
+          "data": {
+            "y_axis": {"field": "Category"},
+            "x_axis": {"field": "Total_Lost_Sales"},
+            "sort": {"order": "DESC"}
+          }
+        },
+        {
+          "visual_id": "forecast_accuracy_histogram",
+          "type": "Column Chart",
+          "title": "Forecast Accuracy Distribution",
+          "position": {"x": 0, "y": 440, "width": 350, "height": 250},
+          "data": {
+            "x_axis": {
+              "field": "Forecast_Accuracy",
+              "bins": [
+                {"label": "0-50%", "min": 0, "max": 0.5},
+                {"label": "50-70%", "min": 0.5, "max": 0.7},
+                {"label": "70-90%", "min": 0.7, "max": 0.9},
+                {"label": "90-100%", "min": 0.9, "max": 1.0}
+              ]
+            },
+            "y_axis": {"field": "Count"}
+          },
+          "conditional_formatting": {
+            "gradient": {"start": "#C73E1D", "end": "#6A994E"}
+          }
+        },
+        {
+          "visual_id": "inventory_costs_stacked",
+          "type": "Stacked Column Chart",
+          "title": "Inventory Costs Breakdown",
+          "position": {"x": 370, "y": 440, "width": 300, "height": 250},
+          "data": {
+            "x_axis": {"field": "Store_Type"},
+            "y_axis": [
+              {"field": "Holding_Cost_Total", "label": "Holding Cost"},
+              {"field": "Stockout_Cost_Total", "label": "Stockout Cost"}
+            ]
+          }
+        },
+        {
+          "visual_id": "stock_vs_optimal_scatter",
+          "type": "Scatter Chart",
+          "title": "Stock Level vs Optimal Stock",
+          "position": {"x": 690, "y": 440, "width": 330, "height": 250},
+          "data": {
+            "x_axis": {"field": "Stock_Level"},
+            "y_axis": {"field": "Optimal_Stock"},
+            "size": {"field": "Lost_Sales"}
+          },
+          "reference_lines": [
+            {"type": "diagonal", "formula": "y=x", "color": "#666", "style": "dashed"}
+          ]
+        },
+        {
+          "visual_id": "inventory_turnover_gauge",
+          "type": "Gauge Chart",
+          "title": "Average Inventory Turnover",
+          "position": {"x": 0, "y": 710, "width": 500, "height": 200},
+          "data": {
+            "value": {"field": "Inventory_Turnover_Avg"},
+            "target": 0.8,
+            "minimum": 0,
+            "maximum": 1.5
+          }
+        }
+      ],
+      
+      "slicers": [
+        {"field": "Date", "type": "Timeline", "position": {"x": 1040, "y": 120, "width": 200, "height": 100}},
+        {"field": "Stock_Status", "type": "Tiles", "position": {"x": 1040, "y": 240, "width": 200, "height": 120}},
+        {"field": "Store_ID", "type": "Dropdown", "position": {"x": 1040, "y": 380, "width": 200, "height": 80}}
+      ]
+    },
+    
+    {
+      "page_name": "Executive Summary",
+      "page_number": 3,
+      "theme": "Executive Dashboard",
+      "primary_color": "#2E86AB",
+      
+      "kpi_cards": [
+        {"title": "Total Revenue", "measure": "Total_Revenue", "format": "$#,##0"},
+        {"title": "Total Profit", "measure": "Total_Profit", "format": "$#,##0"},
+        {"title": "Lost Sales", "measure": "Total_Lost_Sales", "format": "#,##0"},
+        {"title": "Stockout Rate", "measure": "Stockout_Rate", "format": "0.0%"}
+      ],
+      
+      "visualizations": [
+        {
+          "visual_id": "multi_metric_trend",
+          "type": "Line and Clustered Column Chart",
+          "title": "Revenue, Profit & Lost Sales Trend",
+          "position": {"x": 0, "y": 120, "width": 700, "height": 350},
+          "data": {
+            "x_axis": {"field": "Date", "aggregation": "Month"},
+            "column_y_axis": [
+              {"field": "Total_Revenue"},
+              {"field": "Total_Profit"}
+            ],
+            "line_y_axis": [
+              {"field": "Total_Lost_Sales", "secondary_axis": true}
+            ]
+          }
+        },
+        {
+          "visual_id": "key_influencers",
+          "type": "Key Influencers",
+          "title": "What Influences Revenue?",
+          "position": {"x": 720, "y": 120, "width": 500, "height": 350},
+          "data": {
+            "analyze": {"field": "Total_Revenue"},
+            "explain_by": [
+              "Store_Type",
+              "Category",
+              "Holiday_Label",
+              "Fuel_Price",
+              "Stock_Status",
+              "Promotion_Type"
+            ]
+          }
+        },
+        {
+          "visual_id": "problem_severity_matrix",
+          "type": "Matrix",
+          "title": "Problem Severity by Store",
+          "position": {"x": 0, "y": 490, "width": 500, "height": 300},
+          "data": {
+            "rows": ["Store_ID"],
+            "columns": ["Problem_Type"],
+            "values": [{"field": "Issue_Count"}]
+          },
+          "conditional_formatting": {
+            "field": "Issue_Count",
+            "color_scale": {"min": "white", "max": "#C73E1D"}
+          }
+        },
+        {
+          "visual_id": "external_factors_combo",
+          "type": "Line and Clustered Column Chart",
+          "title": "External Factors Impact",
+          "position": {"x": 520, "y": 490, "width": 500, "height": 300},
+          "data": {
+            "x_axis": {"field": "Date", "aggregation": "Month"},
+            "column_y_axis": [{"field": "Total_Revenue"}],
+            "line_y_axis": [
+              {"field": "Avg_Fuel_Price"},
+              {"field": "Avg_Unemployment"},
+              {"field": "Avg_CPI"}
+            ]
+          }
+        },
+        {
+          "visual_id": "top_issues_table",
+          "type": "Table",
+          "title": "Critical Stores Requiring Attention",
+          "position": {"x": 0, "y": 810, "width": 1020, "height": 150},
+          "data": {
+            "columns": [
+              {"field": "Store_ID", "width": 80},
+              {"field": "Avg_Sales_Variance", "format": "0.0%", "width": 120},
+              {"field": "Stockout_Rate", "format": "0.0%", "width": 100},
+              {"field": "Total_Lost_Sales", "format": "#,##0", "width": 100},
+              {"field": "Total_Revenue", "format": "$#,##0", "width": 120}
+            ]
+          },
+          "filters": [
+            {"field": "Avg_Sales_Variance", "operator": "<", "value": -10},
+            {"field": "Stockout_Rate", "operator": ">", "value": 5, "logic": "OR"}
+          ]
+        }
+      ],
+      
+      "navigation_buttons": [
+        {"label": "Sales Analysis", "action": "navigate_to_page", "target": 1, "position": {"x": 1040, "y": 120}},
+        {"label": "Inventory", "action": "navigate_to_page", "target": 2, "position": {"x": 1040, "y": 180}},
+        {"label": "Refresh Data", "action": "refresh", "position": {"x": 1040, "y": 240}}
+      ]
+    }
+  ],
+  
+  "global_settings": {
+    "theme": {
+      "name": "Custom Retail Theme",
+      "font": "Segoe UI",
+      "background": "#FFFFFF",
+      "accent_colors": {
+        "sales_decline": "#C73E1D",
+        "growth": "#6A994E",
+        "inventory_warning": "#F77F00",
+        "primary": "#2E86AB"
+      }
+    },
+    "formatting": {
+      "currency": "USD",
+      "decimal_places": 2,
+      "thousands_separator": ",",
+      "date_format": "MM/DD/YYYY"
+    },
+    "interactions": {
+      "cross_filtering": true,
+      "tooltips": "enhanced",
+      "drill_through_enabled": true
+    }
+  }
+}

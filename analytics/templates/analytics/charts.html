@@ -1,0 +1,86 @@
+{% extends 'analytics/base.html' %}
+{% load static %}
+
+{% block title %}Charts - {{ csv_file.file_name }}{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h2>📊 Visualizations: {{ csv_file.file_name }}</h2>
+        <p class="text-muted">5 core visualizations automatically generated from your retail data</p>
+        
+        <div class="btn-group mb-3">
+            <a href="{% url 'analytics:dashboard' csv_file.id %}" class="btn btn-outline-primary">Dashboard</a>
+            <a href="{% url 'analytics:charts' csv_file.id %}" class="btn btn-primary active">Charts</a>
+            <a href="{% url 'analytics:metrics' csv_file.id %}" class="btn btn-outline-primary">Metrics</a>
+        </div>
+        
+        {% if has_bonus_viz %}
+        <div class="alert alert-success">
+            <strong>🎉 New Column Detected!</strong> System automatically analyzed the new "Promotion_Type" column and generated additional visualization.
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+{% if charts %}
+    {% for chart in charts %}
+        <div class="chart-container">
+            <h4 class="mb-3">{{ chart.title }}</h4>
+            
+            {% if chart.path %}
+                <div class="text-center mb-3">
+                    <img src="{% static chart.path %}" alt="{{ chart.title }}" class="chart-img">
+                </div>
+                
+                <div class="chart-interpretation">
+                    <h6 class="mb-2">📖 Interpretation:</h6>
+                    <p class="mb-0">{{ chart.interpretation }}</p>
+                </div>
+                
+                <!-- Download buttons (Phase 2) -->
+                <div class="mt-3 d-flex justify-content-between align-items-center">
+                    <div class="btn-group btn-group-sm">
+                        <a href="{% url 'analytics:download_chart' csv_file.id 'chart' %}?format=png" 
+                           class="btn btn-outline-primary">
+                            <small>📥 Download PNG</small>
+                        </a>
+                        <a href="{% url 'analytics:download_chart' csv_file.id 'chart' %}?format=pdf" 
+                           class="btn btn-outline-danger">
+                            <small>📄 Download PDF</small>
+                        </a>
+                    </div>
+                    <small class="text-muted">Chart {{ forloop.counter }} of {{ charts|length }}</small>
+                </div>
+            {% else %}
+                <div class="alert alert-warning">
+                    {{ chart.interpretation }}
+                </div>
+            {% endif %}
+        </div>
+    {% endfor %}
+{% else %}
+    <div class="row">
+        <div class="col-12">
+            <div class="alert alert-info">
+                <h5>ℹ️ No visualizations generated</h5>
+                <p class="mb-0">
+                    The system couldn't generate charts for this dataset. 
+                    Please ensure your CSV has numeric columns and appropriate data for visualization.
+                </p>
+            </div>
+        </div>
+    </div>
+{% endif %}
+
+<div class="row mt-4">
+    <div class="col-12 text-center">
+        <a href="{% url 'analytics:dashboard' csv_file.id %}" class="btn btn-outline-secondary me-2">
+            ← Back to Dashboard
+        </a>
+        <a href="{% url 'analytics:metrics' csv_file.id %}" class="btn btn-info">
+            View Detailed Metrics →
+        </a>
+    </div>
+</div>
+{% endblock %}

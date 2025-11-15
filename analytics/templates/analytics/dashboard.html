@@ -1,0 +1,175 @@
+{% extends 'analytics/base.html' %}
+{% load analytics_tags %}
+{% load humanize %}
+
+{% block title %}Dashboard - {{ csv_file.file_name }}{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h2>📊 Dashboard: {{ csv_file.file_name }}</h2>
+        <p class="text-muted">Uploaded on {{ csv_file.uploaded_at|date:"F d, Y at H:i" }}</p>
+        
+        <div class="btn-group mb-3">
+            <a href="{% url 'analytics:dashboard' csv_file.id %}" class="btn btn-primary active">Dashboard</a>
+            <a href="{% url 'analytics:charts' csv_file.id %}" class="btn btn-outline-primary">Charts</a>
+            <a href="{% url 'analytics:metrics' csv_file.id %}" class="btn btn-outline-primary">Metrics</a>
+            <a href="{% url 'analytics:comprehensive_dashboard' csv_file.id %}" class="btn btn-outline-success">
+                <i class="bi bi-graph-up-arrow"></i> Comprehensive Analytics
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- File Metadata -->
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">📋 File Information</h5>
+            </div>
+            <div class="card-body">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">{{ csv_file.row_count|intcomma }}</div>
+                        <div class="stat-label">Total Rows</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ metadata.columns|length }}</div>
+                        <div class="stat-label">Total Columns</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ csv_file.file_size_mb }}</div>
+                        <div class="stat-label">File Size (MB)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ metadata.numeric_columns|length }}</div>
+                        <div class="stat-label">Numeric Columns</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Column Details -->
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">🔢 Numeric Columns</h5>
+            </div>
+            <div class="card-body">
+                {% if metadata.numeric_columns %}
+                    <ul class="list-group list-group-flush">
+                        {% for col in metadata.numeric_columns %}
+                            <li class="list-group-item">{{ col }}</li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="text-muted">No numeric columns found</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">📝 Categorical Columns</h5>
+            </div>
+            <div class="card-body">
+                {% if metadata.categorical_columns %}
+                    <ul class="list-group list-group-flush">
+                        {% for col in metadata.categorical_columns %}
+                            <li class="list-group-item">{{ col }}</li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="text-muted">No categorical columns found</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Summary Statistics -->
+{% if stats %}
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">📈 Summary Statistics</h5>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Column</th>
+                                <th>Mean</th>
+                                <th>Std Dev</th>
+                                <th>Min</th>
+                                <th>Median</th>
+                                <th>Max</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for col in stats.mean.keys %}
+                                <tr>
+                                    <td><strong>{{ col }}</strong></td>
+                                    <td>{{ stats.mean|get_item:col|floatformat:2 }}</td>
+                                    <td>{{ stats.std|get_item:col|floatformat:2 }}</td>
+                                    <td>{{ stats.min|get_item:col|floatformat:2 }}</td>
+                                    <td>{{ stats.median|get_item:col|floatformat:2 }}</td>
+                                    <td>{{ stats.max|get_item:col|floatformat:2 }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!-- Data Preview -->
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">👁️ Data Preview (First 10 Rows)</h5>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    {{ preview_data|safe }}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Actions -->
+<div class="row">
+    <div class="col-12 text-center">
+        <a href="{% url 'analytics:charts' csv_file.id %}" class="btn btn-success btn-lg me-2">
+            📊 View Charts (5 Visualizations)
+        </a>
+        <a href="{% url 'analytics:metrics' csv_file.id %}" class="btn btn-info btn-lg">
+            📉 View Detailed Metrics
+        </a>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Add custom template tag for dictionary access
+    var templateFilters = {
+        get_item: function(dictionary, key) {
+            return dictionary[key];
+        }
+    };
+</script>
+{% endblock %}

@@ -1,0 +1,116 @@
+{% extends 'analytics/base.html' %}
+
+{% block title %}Home - Retail Analytics{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="text-center mb-5">
+            <h1 class="display-4 mb-3">🛍️ Retail Analytics Platform</h1>
+            <p class="lead text-muted">Upload CSV files and gain instant insights through powerful visualizations</p>
+            <a href="{% url 'analytics:upload' %}" class="btn btn-primary btn-lg mt-3">
+                📤 Upload New CSV
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">✨ Features</h5>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li class="mb-2">📈 <strong>Line Charts:</strong> Weekly sales trends over time</li>
+                    <li class="mb-2">📊 <strong>Bar Charts:</strong> Store comparison & holiday analysis</li>
+                    <li class="mb-2">🔍 <strong>Scatter Plots:</strong> Temperature vs sales correlation</li>
+                    <li class="mb-2">🔥 <strong>Heatmaps:</strong> Correlation matrix for all metrics</li>
+                    <li class="mb-2">📉 <strong>Statistics:</strong> Mean, median, std, correlations</li>
+                    <li class="mb-2">🆕 <strong>Auto-Extension:</strong> Detects new columns automatically</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">📁 Recently Uploaded Files</h5>
+            </div>
+            <div class="card-body">
+                {% if csv_files %}
+                    <div class="list-group">
+                        {% for csv in csv_files %}
+                            <div class="list-group-item">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="mb-1">{{ csv.file_name }}</h6>
+                                        <small class="text-muted">
+                                            Uploaded: {{ csv.uploaded_at|date:"M d, Y H:i" }} | 
+                                            Rows: {{ csv.row_count }} | 
+                                            Size: {{ csv.file_size_mb }} MB
+                                        </small>
+                                    </div>
+                                    <div class="btn-group btn-group-sm">
+                                        <a href="{% url 'analytics:dashboard' csv.id %}" class="btn btn-outline-primary">Dashboard</a>
+                                        <a href="{% url 'analytics:charts' csv.id %}" class="btn btn-outline-success">Charts</a>
+                                        <a href="{% url 'analytics:metrics' csv.id %}" class="btn btn-outline-info">Metrics</a>
+                                    </div>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <p class="text-muted text-center py-4">
+                        No files uploaded yet. Upload your first CSV to get started!
+                    </p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">🚀 Quick Start Guide</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-3 text-center mb-3">
+                        <div class="mb-3">
+                            <span style="font-size: 3rem;">1️⃣</span>
+                        </div>
+                        <h6>Upload CSV</h6>
+                        <p class="small text-muted">Click "Upload New CSV" and select your retail data file</p>
+                    </div>
+                    <div class="col-md-3 text-center mb-3">
+                        <div class="mb-3">
+                            <span style="font-size: 3rem;">2️⃣</span>
+                        </div>
+                        <h6>View Dashboard</h6>
+                        <p class="small text-muted">See data preview and summary statistics</p>
+                    </div>
+                    <div class="col-md-3 text-center mb-3">
+                        <div class="mb-3">
+                            <span style="font-size: 3rem;">3️⃣</span>
+                        </div>
+                        <h6>Explore Charts</h6>
+                        <p class="small text-muted">View interactive visualizations with interpretations</p>
+                    </div>
+                    <div class="col-md-3 text-center mb-3">
+                        <div class="mb-3">
+                            <span style="font-size: 3rem;">4️⃣</span>
+                        </div>
+                        <h6>Analyze Metrics</h6>
+                        <p class="small text-muted">Deep dive into correlations and statistics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

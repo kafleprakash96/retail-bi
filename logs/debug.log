@@ -1,0 +1,327 @@
+INFO 2025-11-15 14:40:50,562 autoreload 17241 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 14:40:59,770 basehttp 17241 6128070656 "GET / HTTP/1.1" 200 20437
+INFO 2025-11-15 14:41:02,342 basehttp 17241 6128070656 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 14:41:09,323 basehttp 17241 6128070656 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 14:41:09,339 basehttp 17241 6128070656 "GET /dashboard/11/ HTTP/1.1" 200 17260
+INFO 2025-11-15 14:41:18,164 basehttp 17241 6128070656 "GET /charts/11/ HTTP/1.1" 200 14238
+INFO 2025-11-15 14:41:18,204 basehttp 17241 6144897024 "GET /static/analytics/charts/viz2_sales_by_store_11.png HTTP/1.1" 200 41412
+INFO 2025-11-15 14:41:18,204 basehttp 17241 6128070656 "GET /static/analytics/charts/viz1_sales_trend_11.png HTTP/1.1" 200 220304
+INFO 2025-11-15 14:41:18,384 basehttp 17241 6144897024 "GET /static/analytics/charts/viz4_holiday_comparison_11.png HTTP/1.1" 200 41291
+INFO 2025-11-15 14:41:18,385 basehttp 17241 6161723392 "GET /static/analytics/charts/viz5_correlation_heatmap_11.png HTTP/1.1" 200 161968
+INFO 2025-11-15 14:41:18,388 basehttp 17241 6128070656 "GET /static/analytics/charts/viz3_temp_vs_sales_11.png HTTP/1.1" 200 1128436
+INFO 2025-11-15 14:43:02,689 basehttp 17241 6128070656 "GET /metrics/11/ HTTP/1.1" 200 20913
+INFO 2025-11-15 14:43:05,155 basehttp 17241 6128070656 "GET /charts/11/ HTTP/1.1" 200 14238
+INFO 2025-11-15 14:43:05,184 basehttp 17241 6161723392 "GET /static/analytics/charts/viz2_sales_by_store_11.png HTTP/1.1" 200 41412
+INFO 2025-11-15 14:43:05,185 basehttp 17241 6128070656 "GET /static/analytics/charts/viz1_sales_trend_11.png HTTP/1.1" 200 220304
+INFO 2025-11-15 14:43:05,382 basehttp 17241 6144897024 "GET /static/analytics/charts/viz4_holiday_comparison_11.png HTTP/1.1" 200 41291
+INFO 2025-11-15 14:43:05,384 basehttp 17241 6128070656 "GET /static/analytics/charts/viz5_correlation_heatmap_11.png HTTP/1.1" 200 161968
+INFO 2025-11-15 14:43:05,386 basehttp 17241 6161723392 "GET /static/analytics/charts/viz3_temp_vs_sales_11.png HTTP/1.1" 200 1128436
+INFO 2025-11-15 14:44:53,638 basehttp 17241 6161723392 "GET /metrics/11/ HTTP/1.1" 200 20913
+INFO 2025-11-15 14:45:01,359 basehttp 17241 6161723392 "GET /charts/11/ HTTP/1.1" 200 14238
+INFO 2025-11-15 14:45:01,388 basehttp 17241 6128070656 "GET /static/analytics/charts/viz2_sales_by_store_11.png HTTP/1.1" 200 41412
+INFO 2025-11-15 14:45:01,389 basehttp 17241 6161723392 "GET /static/analytics/charts/viz1_sales_trend_11.png HTTP/1.1" 200 220304
+INFO 2025-11-15 14:45:01,582 basehttp 17241 6128070656 "GET /static/analytics/charts/viz4_holiday_comparison_11.png HTTP/1.1" 200 41291
+INFO 2025-11-15 14:45:01,583 basehttp 17241 6144897024 "GET /static/analytics/charts/viz5_correlation_heatmap_11.png HTTP/1.1" 200 161968
+INFO 2025-11-15 14:45:01,586 basehttp 17241 6161723392 "GET /static/analytics/charts/viz3_temp_vs_sales_11.png HTTP/1.1" 200 1128436
+INFO 2025-11-15 14:45:10,493 basehttp 17241 6161723392 "GET /metrics/11/ HTTP/1.1" 200 20913
+INFO 2025-11-15 14:45:12,329 basehttp 17241 6161723392 "GET /charts/11/ HTTP/1.1" 200 14238
+INFO 2025-11-15 14:45:12,358 basehttp 17241 6161723392 "GET /static/analytics/charts/viz2_sales_by_store_11.png HTTP/1.1" 200 41412
+INFO 2025-11-15 14:45:12,359 basehttp 17241 6144897024 "GET /static/analytics/charts/viz1_sales_trend_11.png HTTP/1.1" 200 220304
+INFO 2025-11-15 14:45:12,552 basehttp 17241 6161723392 "GET /static/analytics/charts/viz4_holiday_comparison_11.png HTTP/1.1" 200 41291
+INFO 2025-11-15 14:45:12,556 basehttp 17241 6128070656 "GET /static/analytics/charts/viz5_correlation_heatmap_11.png HTTP/1.1" 200 161968
+INFO 2025-11-15 14:45:12,560 basehttp 17241 6144897024 "GET /static/analytics/charts/viz3_temp_vs_sales_11.png HTTP/1.1" 200 1128436
+INFO 2025-11-15 14:56:26,358 autoreload 17241 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/services/visualizer.py changed, reloading.
+INFO 2025-11-15 14:56:26,924 autoreload 22012 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 14:57:07,252 autoreload 22012 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 14:57:07,759 autoreload 22227 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 14:57:18,976 autoreload 22227 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/urls.py changed, reloading.
+INFO 2025-11-15 14:57:19,458 autoreload 22296 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 14:59:46,620 autoreload 23445 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:00:10,784 autoreload 24002 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:00:15,076 basehttp 24002 6122958848 "GET / HTTP/1.1" 200 20451
+INFO 2025-11-15 15:00:16,901 basehttp 24002 6122958848 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 15:00:30,577 basehttp 24002 6122958848 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:00:30,607 basehttp 24002 6122958848 "GET /dashboard/12/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:00:36,783 basehttp 24002 6122958848 "GET /charts/12/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:00:36,815 basehttp 24002 6122958848 "GET /static/analytics/charts/viz5_correlation_heatmap_12.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:00:49,578 basehttp 24002 6122958848 "GET /metrics/12/ HTTP/1.1" 200 64227
+INFO 2025-11-15 15:01:04,996 basehttp 24002 6122958848 "GET /charts/12/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:01:05,042 basehttp 24002 6122958848 "GET /static/analytics/charts/viz5_correlation_heatmap_12.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:01:40,577 autoreload 24002 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/services/visualizer.py changed, reloading.
+INFO 2025-11-15 15:01:41,207 autoreload 24456 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:02:03,833 basehttp 24456 6202208256 "GET /metrics/12/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:02:03,842 basehttp 24456 6202208256 "GET /upload/ HTTP/1.1" 200 8398
+INFO 2025-11-15 15:02:13,331 basehttp 24456 6202208256 "GET / HTTP/1.1" 200 20460
+INFO 2025-11-15 15:03:09,270 basehttp 24456 6202208256 "GET /dashboard/12/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:03:09,277 basehttp 24456 6202208256 "GET /upload/ HTTP/1.1" 200 8398
+INFO 2025-11-15 15:03:12,869 basehttp 24456 6202208256 "GET /charts/11/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:03:12,877 basehttp 24456 6202208256 "GET /upload/ HTTP/1.1" 200 8398
+INFO 2025-11-15 15:04:22,328 autoreload 24456 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:04:22,845 autoreload 25222 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:04:32,978 autoreload 25222 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:04:33,417 autoreload 25278 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:05:41,595 autoreload 26046 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:05:46,070 basehttp 26046 6193377280 "GET / HTTP/1.1" 200 20460
+INFO 2025-11-15 15:05:48,380 basehttp 26046 6193377280 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 15:05:54,095 basehttp 26046 6193377280 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:05:54,124 basehttp 26046 6193377280 "GET /dashboard/13/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:05:57,297 basehttp 26046 6193377280 "GET /charts/13/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:05:57,338 basehttp 26046 6193377280 "GET /static/analytics/charts/viz5_correlation_heatmap_13.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:06:02,609 basehttp 26046 6193377280 "GET /metrics/13/ HTTP/1.1" 200 64227
+INFO 2025-11-15 15:06:06,309 basehttp 26046 6193377280 "GET /charts/13/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:06:06,351 basehttp 26046 6193377280 "GET /static/analytics/charts/viz5_correlation_heatmap_13.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:06:33,691 autoreload 26046 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:06:34,319 autoreload 26309 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:06:39,915 basehttp 26309 6204108800 "GET /charts/13/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:06:39,928 basehttp 26309 6204108800 "GET /upload/ HTTP/1.1" 200 8398
+INFO 2025-11-15 15:06:46,184 basehttp 26309 6204108800 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:06:46,215 basehttp 26309 6204108800 "GET /dashboard/14/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:06:49,653 basehttp 26309 6204108800 "GET /charts/14/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:06:49,696 basehttp 26309 6204108800 "GET /static/analytics/charts/viz5_correlation_heatmap_14.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:09:14,358 autoreload 26309 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:09:14,938 autoreload 27088 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:09:31,333 autoreload 27088 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:09:31,767 autoreload 27177 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:10:14,674 autoreload 27177 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:10:15,238 autoreload 27385 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:12:20,430 autoreload 27385 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:12:21,006 autoreload 27978 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:12:41,393 autoreload 27978 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:12:41,907 autoreload 28079 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:12:51,086 basehttp 28079 6205534208 "GET / HTTP/1.1" 200 20476
+INFO 2025-11-15 15:12:58,952 basehttp 28079 6205534208 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 15:13:05,664 basehttp 28079 6205534208 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:13:05,691 basehttp 28079 6205534208 "GET /dashboard/15/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:13:08,736 basehttp 28079 6205534208 "GET /charts/15/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:13:08,771 basehttp 28079 6205534208 "GET /static/analytics/charts/viz5_correlation_heatmap_15.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:13:14,774 autoreload 28675 8432574208 Watching for file changes with StatReloader
+ERROR 2025-11-15 15:13:20,057 log 28079 6239186944 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:13:20,059 basehttp 28079 6239186944 "GET / HTTP/1.1" 400 74563
+ERROR 2025-11-15 15:13:20,513 log 28079 6256013312 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:13:20,514 basehttp 28079 6256013312 "GET /favicon.ico HTTP/1.1" 400 74516
+ERROR 2025-11-15 15:13:28,714 log 28079 6239186944 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:13:28,715 basehttp 28079 6239186944 "GET / HTTP/1.1" 400 74563
+ERROR 2025-11-15 15:13:29,166 log 28079 6256013312 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:13:29,167 basehttp 28079 6256013312 "GET /favicon.ico HTTP/1.1" 400 74516
+INFO 2025-11-15 15:13:38,492 autoreload 28675 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:13:38,493 autoreload 28079 8432574208 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:13:39,044 autoreload 28813 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:13:39,131 autoreload 28814 8432574208 Watching for file changes with StatReloader
+ERROR 2025-11-15 15:13:54,685 log 28814 6195638272 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:13:54,686 basehttp 28814 6195638272 "GET / HTTP/1.1" 400 74563
+ERROR 2025-11-15 15:13:55,171 log 28814 6212464640 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:13:55,172 basehttp 28814 6212464640 "GET /favicon.ico HTTP/1.1" 400 74516
+WARNING 2025-11-15 15:14:01,445 log 28814 6195638272 Not Found: /analytics/comprehensive-dashboard/
+WARNING 2025-11-15 15:14:01,445 basehttp 28814 6195638272 "GET /analytics/comprehensive-dashboard/?id=3a6e9ed1-e19f-4888-9877-381b9340af6f&vscodeBrowserReqId=1763219641435 HTTP/1.1" 404 4928
+WARNING 2025-11-15 15:15:37,137 log 28814 6212464640 Not Found: /analytics/comprehensive-dashboard/15/
+WARNING 2025-11-15 15:15:37,137 basehttp 28814 6212464640 "GET /analytics/comprehensive-dashboard/15/ HTTP/1.1" 404 4860
+WARNING 2025-11-15 15:15:49,824 log 28814 6195638272 Not Found: /analytics/comprehensive/15/
+WARNING 2025-11-15 15:15:49,824 basehttp 28814 6195638272 "GET /analytics/comprehensive/15/?id=3a6e9ed1-e19f-4888-9877-381b9340af6f&vscodeBrowserReqId=1763219749818 HTTP/1.1" 404 4907
+WARNING 2025-11-15 15:16:29,791 log 28814 6212464640 Not Found: /analytics/comprehensive/15/
+WARNING 2025-11-15 15:16:29,792 basehttp 28814 6212464640 "HEAD /analytics/comprehensive/15/ HTTP/1.1" 404 0
+INFO 2025-11-15 15:17:02,440 basehttp 28814 6212464640 "HEAD /comprehensive/15/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:17:34,429 autoreload 30528 8432574208 Watching for file changes with StatReloader
+INFO 2025-11-15 15:17:50,165 autoreload 31067 8432574208 Watching for file changes with StatReloader
+ERROR 2025-11-15 15:17:55,297 log 31067 6166573056 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:17:55,299 basehttp 31067 6166573056 "GET / HTTP/1.1" 400 74613
+ERROR 2025-11-15 15:17:55,884 log 31067 6183399424 Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/http/request.py", line 202, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+WARNING 2025-11-15 15:17:55,886 basehttp 31067 6183399424 "GET /favicon.ico HTTP/1.1" 400 74566
+INFO 2025-11-15 15:30:00,559 autoreload 6706 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:30:12,632 basehttp 6706 6195130368 "GET / HTTP/1.1" 200 20475
+WARNING 2025-11-15 15:30:13,213 log 6706 6195130368 Not Found: /favicon.ico
+WARNING 2025-11-15 15:30:13,214 basehttp 6706 6195130368 "GET /favicon.ico HTTP/1.1" 404 4782
+INFO 2025-11-15 15:30:14,655 basehttp 6706 6195130368 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 15:30:21,019 basehttp 6706 6195130368 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:30:21,050 basehttp 6706 6195130368 "GET /dashboard/16/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:30:24,378 basehttp 6706 6195130368 "GET /charts/16/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:30:24,414 basehttp 6706 6195130368 "GET /static/analytics/charts/viz5_correlation_heatmap_16.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:34:46,799 autoreload 6706 8530452224 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:34:47,440 autoreload 8093 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:35:09,858 autoreload 8093 8530452224 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:35:10,263 autoreload 8212 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:36:32,855 autoreload 8212 8530452224 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py changed, reloading.
+INFO 2025-11-15 15:36:33,308 autoreload 8556 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:41:19,399 autoreload 9774 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:45:33,670 autoreload 15911 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:45:37,616 basehttp 15911 6162427904 "GET / HTTP/1.1" 200 20474
+INFO 2025-11-15 15:45:39,218 basehttp 15911 6162427904 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 15:45:44,331 basehttp 15911 6162427904 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:45:44,361 basehttp 15911 6162427904 "GET /dashboard/17/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:45:47,417 basehttp 15911 6162427904 "GET /charts/17/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:45:47,451 basehttp 15911 6162427904 "GET /static/analytics/charts/viz5_correlation_heatmap_17.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:46:00,961 basehttp 15911 6162427904 "GET /metrics/17/ HTTP/1.1" 200 64227
+INFO 2025-11-15 15:46:05,498 basehttp 15911 6162427904 "GET /charts/17/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:46:05,540 basehttp 15911 6162427904 "GET /static/analytics/charts/viz5_correlation_heatmap_17.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:46:12,302 autoreload 15911 8530452224 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/services/visualizer.py changed, reloading.
+INFO 2025-11-15 15:46:12,869 autoreload 16115 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:46:17,300 basehttp 16115 6191149056 "GET /charts/17/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:46:17,313 basehttp 16115 6191149056 "GET /upload/ HTTP/1.1" 200 8398
+INFO 2025-11-15 15:46:23,273 basehttp 16115 6191149056 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:46:23,301 basehttp 16115 6191149056 "GET /dashboard/18/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:46:25,789 basehttp 16115 6191149056 "GET /charts/18/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:46:25,826 basehttp 16115 6191149056 "GET /static/analytics/charts/viz5_correlation_heatmap_18.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:46:27,231 basehttp 16115 6191149056 "GET /dashboard/18/ HTTP/1.1" 200 38288
+INFO 2025-11-15 15:50:43,005 autoreload 17767 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:50:56,594 autoreload 17767 8530452224 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/services/visualizer.py changed, reloading.
+INFO 2025-11-15 15:50:56,880 autoreload 17832 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:51:01,930 autoreload 17832 8530452224 /Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/services/visualizer.py changed, reloading.
+INFO 2025-11-15 15:51:02,381 autoreload 17853 8530452224 Watching for file changes with StatReloader
+INFO 2025-11-15 15:51:05,795 basehttp 17853 6127726592 "GET / HTTP/1.1" 200 20477
+INFO 2025-11-15 15:51:08,279 basehttp 17853 6127726592 "GET /upload/ HTTP/1.1" 200 8083
+INFO 2025-11-15 15:51:15,258 basehttp 17853 6127726592 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-11-15 15:51:15,287 basehttp 17853 6127726592 "GET /dashboard/19/ HTTP/1.1" 200 38603
+INFO 2025-11-15 15:51:17,789 basehttp 17853 6127726592 "GET /charts/19/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:51:17,828 basehttp 17853 6127726592 "GET /static/analytics/charts/viz5_correlation_heatmap_19.png HTTP/1.1" 200 831139
+INFO 2025-11-15 15:51:20,580 basehttp 17853 6127726592 "GET /metrics/19/ HTTP/1.1" 200 64227
+INFO 2025-11-15 15:51:22,766 basehttp 17853 6127726592 "GET /charts/19/ HTTP/1.1" 200 7965
+INFO 2025-11-15 15:51:22,806 basehttp 17853 6127726592 "GET /static/analytics/charts/viz5_correlation_heatmap_19.png HTTP/1.1" 200 831139
+ERROR 2025-11-15 15:52:20,222 log 17853 6127726592 Internal Server Error: /comprehensive/19/
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/analytics/views.py", line 501, in comprehensive_retail_dashboard
+    return render(request, 'analytics/comprehensive_dashboard.html', context)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/prakashkafle/Documents/cumberlands/assignments/analyzing_and-visualizing/retail-bi/venv/lib/python3.13/site-packages/django/template/base.py", line 577, in invalid_block_tag
+    raise self.error(
+    ...<3 lines>...
+    )
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 392: 'endblock'. Did you forget to register or load this tag?
+ERROR 2025-11-15 15:52:20,225 basehttp 17853 6127726592 "GET /comprehensive/19/ HTTP/1.1" 500 211197
+INFO 2025-11-15 15:53:11,204 basehttp 17853 6127726592 "GET /comprehensive/19/ HTTP/1.1" 200 28143
+INFO 2025-11-15 15:53:11,235 basehttp 17853 6144552960 "GET /static/analytics/charts/store_performance_19.png HTTP/1.1" 200 62615
+INFO 2025-11-15 15:53:11,237 basehttp 17853 6127726592 "GET /static/analytics/charts/sales_trend_19.png HTTP/1.1" 200 371956
+INFO 2025-11-15 15:53:11,558 basehttp 17853 6127726592 "GET /static/analytics/charts/holiday_impact_19.png HTTP/1.1" 200 49858
+INFO 2025-11-15 15:53:11,558 basehttp 17853 6161379328 "GET /static/analytics/charts/category_performance_19.png HTTP/1.1" 200 62725
+INFO 2025-11-15 15:53:11,561 basehttp 17853 6195032064 "GET /static/analytics/charts/lost_sales_19.png HTTP/1.1" 200 61471
+INFO 2025-11-15 15:53:11,562 basehttp 17853 6178205696 "GET /static/analytics/charts/stockout_overstock_19.png HTTP/1.1" 200 88416
+INFO 2025-11-15 15:53:11,562 basehttp 17853 6144552960 "GET /static/analytics/charts/external_factors_19.png HTTP/1.1" 200 124850
+INFO 2025-11-15 15:53:11,563 basehttp 17853 6211858432 "GET /static/analytics/charts/forecast_accuracy_19.png HTTP/1.1" 200 94241
+INFO 2025-11-15 15:53:11,563 basehttp 17853 6127726592 "GET /static/analytics/charts/inventory_cost_19.png HTTP/1.1" 200 84276
+INFO 2025-11-15 15:53:11,564 basehttp 17853 6161379328 "GET /static/analytics/charts/inventory_distribution_19.png HTTP/1.1" 200 107942

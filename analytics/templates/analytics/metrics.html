@@ -1,0 +1,206 @@
+{% extends 'analytics/base.html' %}
+{% load analytics_tags %}
+
+{% block title %}Metrics - {{ csv_file.file_name }}{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-12">
+        <h2>📉 Detailed Metrics: {{ csv_file.file_name }}</h2>
+        <p class="text-muted">Comprehensive statistical analysis of your data</p>
+        
+        <div class="btn-group mb-3">
+            <a href="{% url 'analytics:dashboard' csv_file.id %}" class="btn btn-outline-primary">Dashboard</a>
+            <a href="{% url 'analytics:charts' csv_file.id %}" class="btn btn-outline-primary">Charts</a>
+            <a href="{% url 'analytics:metrics' csv_file.id %}" class="btn btn-primary active">Metrics</a>
+        </div>
+    </div>
+</div>
+
+<!-- Summary Statistics -->
+{% if stats %}
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">📊 Statistical Summary</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted mb-3">
+                    Summary statistics for all numeric columns in your dataset.
+                    These metrics help you understand the central tendency, dispersion, and range of your data.
+                </p>
+                
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover table-bordered">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Metric</th>
+                                <th>Description</th>
+                                {% for col in stats.mean.keys %}
+                                    <th>{{ col }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Mean</strong></td>
+                                <td class="text-muted">Average value</td>
+                                {% for col in stats.mean.keys %}
+                                    <td>{{ stats.mean|get_item:col|floatformat:3 }}</td>
+                                {% endfor %}
+                            </tr>
+                            <tr>
+                                <td><strong>Standard Deviation</strong></td>
+                                <td class="text-muted">Measure of variability</td>
+                                {% for col in stats.std.keys %}
+                                    <td>{{ stats.std|get_item:col|floatformat:3 }}</td>
+                                {% endfor %}
+                            </tr>
+                            <tr>
+                                <td><strong>Minimum</strong></td>
+                                <td class="text-muted">Smallest value</td>
+                                {% for col in stats.min.keys %}
+                                    <td>{{ stats.min|get_item:col|floatformat:3 }}</td>
+                                {% endfor %}
+                            </tr>
+                            <tr>
+                                <td><strong>Median</strong></td>
+                                <td class="text-muted">Middle value (50th percentile)</td>
+                                {% for col in stats.median.keys %}
+                                    <td>{{ stats.median|get_item:col|floatformat:3 }}</td>
+                                {% endfor %}
+                            </tr>
+                            <tr>
+                                <td><strong>Maximum</strong></td>
+                                <td class="text-muted">Largest value</td>
+                                {% for col in stats.max.keys %}
+                                    <td>{{ stats.max|get_item:col|floatformat:3 }}</td>
+                                {% endfor %}
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="alert alert-info mt-3">
+                    <h6>📖 How to interpret these statistics:</h6>
+                    <ul class="mb-0 small">
+                        <li><strong>Mean:</strong> The average gives you a sense of the typical value in your dataset.</li>
+                        <li><strong>Standard Deviation:</strong> Higher values indicate more variability/spread in the data.</li>
+                        <li><strong>Min/Max:</strong> Shows the range of values - useful for detecting outliers.</li>
+                        <li><strong>Median:</strong> Less affected by outliers than mean - better for skewed distributions.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!-- Correlation Matrix -->
+{% if corr_html %}
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">🔥 Correlation Matrix</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted mb-3">
+                    Correlation values range from -1 to +1. Values close to +1 indicate strong positive correlation,
+                    values close to -1 indicate strong negative correlation, and values near 0 indicate weak or no correlation.
+                </p>
+                
+                <div class="table-responsive">
+                    {{ corr_html|safe }}
+                </div>
+                
+                <div class="alert alert-info mt-3">
+                    <h6>📖 Understanding Correlations:</h6>
+                    <ul class="mb-0 small">
+                        <li><strong>+1.0:</strong> Perfect positive correlation - variables move together</li>
+                        <li><strong>+0.7 to +1.0:</strong> Strong positive correlation</li>
+                        <li><strong>+0.3 to +0.7:</strong> Moderate positive correlation</li>
+                        <li><strong>-0.3 to +0.3:</strong> Weak or no correlation</li>
+                        <li><strong>-0.7 to -0.3:</strong> Moderate negative correlation</li>
+                        <li><strong>-1.0 to -0.7:</strong> Strong negative correlation</li>
+                        <li><strong>-1.0:</strong> Perfect negative correlation - variables move inversely</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!-- Key Insights -->
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">💡 Key Insights</h5>
+            </div>
+            <div class="card-body">
+                <h6>What to look for in your metrics:</h6>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h6 class="card-title">📈 Trends</h6>
+                                <p class="card-text small">
+                                    Compare means and medians. If they differ significantly, your data might be skewed.
+                                    Look for patterns in how different stores or time periods perform.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h6 class="card-title">🔍 Outliers</h6>
+                                <p class="card-text small">
+                                    Large differences between min/max and mean/median may indicate outliers.
+                                    High standard deviation suggests high variability in your data.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h6 class="card-title">🔗 Relationships</h6>
+                                <p class="card-text small">
+                                    Strong correlations reveal which factors influence each other.
+                                    Use this to identify key drivers of sales or performance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h6 class="card-title">⚠️ Multicollinearity</h6>
+                                <p class="card-text small">
+                                    Very high correlations (>0.9) between predictors may indicate redundancy.
+                                    Consider this when building predictive models.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12 text-center">
+        <a href="{% url 'analytics:dashboard' csv_file.id %}" class="btn btn-outline-secondary me-2">
+            ← Back to Dashboard
+        </a>
+        <a href="{% url 'analytics:charts' csv_file.id %}" class="btn btn-success">
+            View Charts →
+        </a>
+    </div>
+</div>
+{% endblock %}

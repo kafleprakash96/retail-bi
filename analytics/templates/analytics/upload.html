@@ -1,0 +1,74 @@
+{% extends 'analytics/base.html' %}
+
+{% block title %}Upload CSV - Retail Analytics{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card">
+            <div class="card-header">
+                <h4 class="mb-0">📤 Upload CSV File</h4>
+            </div>
+            <div class="card-body">
+                <p class="text-muted mb-4">
+                    Upload your retail data CSV file. The file will be parsed using pandas, 
+                    and only metadata will be stored in the database. The actual data is kept in memory for analysis.
+                </p>
+                
+                <form method="post" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    
+                    <div class="mb-4">
+                        <label for="{{ form.file_path.id_for_label }}" class="form-label">
+                            <strong>Select CSV File</strong>
+                        </label>
+                        {{ form.file_path }}
+                        
+                        {% if form.file_path.errors %}
+                            <div class="text-danger mt-2">
+                                {{ form.file_path.errors }}
+                            </div>
+                        {% endif %}
+                        
+                        <div class="form-text">
+                            Maximum file size: 50MB. Only CSV files are accepted.
+                        </div>
+                    </div>
+                    
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            Upload and Process
+                        </button>
+                        <a href="{% url 'analytics:home' %}" class="btn btn-outline-secondary">
+                            Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5 class="mb-0">ℹ️ Expected CSV Format</h5>
+            </div>
+            <div class="card-body">
+                <p class="mb-2"><strong>Typical retail data columns:</strong></p>
+                <ul class="small">
+                    <li><code>Date</code> - Date of the observation</li>
+                    <li><code>Store</code> - Store identifier</li>
+                    <li><code>Weekly_Sales</code> - Sales for the week</li>
+                    <li><code>Temperature</code> - Average temperature</li>
+                    <li><code>Fuel_Price</code> - Fuel price in the region</li>
+                    <li><code>CPI</code> - Consumer Price Index</li>
+                    <li><code>Unemployment</code> - Unemployment rate</li>
+                    <li><code>IsHoliday</code> - Whether it's a holiday week</li>
+                </ul>
+                <p class="small text-muted mb-0">
+                    <strong>Note:</strong> The system will automatically detect column types and generate 
+                    appropriate visualizations based on your data structure.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
